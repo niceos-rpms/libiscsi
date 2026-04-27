@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/sahlberg/libiscsi"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libiscsi",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libiscsi"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.20.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f11bbdb3080ea0ffb9029e39b4495054b6f902f79619b42d43b2acf99c898ec9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "39922332afbfca9f58949c9352b13f51bc966153f35454ed32b6519a9859d01d"
+        }
+      ],
+      "purl": "pkg:rpm/libiscsi@1.20.3-1",
+      "type": "library",
+      "version": "1.20.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "212f6e1fd8e7ddb4b02208aafc6de600f6f330f40359babeefdd83b0c79d47a1"
+        }
+      ],
+      "name": "libiscsi-1.20.3.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/sahlberg/libiscsi/archive/1.20.3.tar.gz#/libiscsi-1.20.3.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libiscsi-1.20.3.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/sahlberg/libiscsi"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libiscsi",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libiscsi"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.20.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f11bbdb3080ea0ffb9029e39b4495054b6f902f79619b42d43b2acf99c898ec9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "39922332afbfca9f58949c9352b13f51bc966153f35454ed32b6519a9859d01d"
+        }
+      ],
+      "purl": "pkg:rpm/libiscsi@1.20.3-1",
+      "type": "library",
+      "version": "1.20.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

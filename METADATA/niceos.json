@@ -1,0 +1,110 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:sahlberg:libiscsi:*:*:*:*:*:*:*:*",
+      "reason": "github sahlberg/libiscsi"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libiscsi:libiscsi:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gnutls-devel",
+      "libtool",
+      "make",
+      "pkgconfig",
+      "popt-devel"
+    ],
+    "Requires": [
+      "libiscsi(x86-64) = 1.20.3-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libiscsi@1.20.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "39922332afbfca9f58949c9352b13f51bc966153f35454ed32b6519a9859d01d",
+  "metadata_format": 2,
+  "package_dir": "libiscsi",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libiscsi.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libiscsi-1.20.3.tar.gz",
+        "gost12": "6135638b6a381d18c08bc6012a38743db48e7c66e5e2fac70234a8f97fd9bd12",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libiscsi-1.20.3.tar.gz",
+        "remote_url": "https://github.com/sahlberg/libiscsi/archive/1.20.3.tar.gz#/libiscsi-1.20.3.tar.gz",
+        "sha256": "212f6e1fd8e7ddb4b02208aafc6de600f6f330f40359babeefdd83b0c79d47a1",
+        "size": 327211,
+        "token": "https://github.com/sahlberg/libiscsi/archive/1.20.3.tar.gz#/libiscsi-1.20.3.tar.gz",
+        "wanted": "libiscsi-1.20.3.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.20.3-1",
+    "gost12": "539e2de9674ef1b6368e91b70a10756ad85e6b42be222fe177ee3e1fc459fe21",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "libiscsi",
+    "preprocessed_sha256": "b9bd3b7a3df7d793a6009c6eff92853c39a5ea5a650fa64d49096242d6036fae",
+    "release": "1",
+    "sha256": "f11bbdb3080ea0ffb9029e39b4495054b6f902f79619b42d43b2acf99c898ec9",
+    "summary": "Library for accessing iSCSI devices",
+    "url": "https://github.com/sahlberg/libiscsi",
+    "version": "1.20.3"
+  },
+  "upstream_hints": {
+    "github": [
+      "sahlberg/libiscsi"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

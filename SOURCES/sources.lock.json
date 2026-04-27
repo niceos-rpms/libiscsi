@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libiscsi-1.20.3.tar.gz",
+      "gost12": "6135638b6a381d18c08bc6012a38743db48e7c66e5e2fac70234a8f97fd9bd12",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libiscsi-1.20.3.tar.gz",
+      "remote_url": "https://github.com/sahlberg/libiscsi/archive/1.20.3.tar.gz#/libiscsi-1.20.3.tar.gz",
+      "sha256": "212f6e1fd8e7ddb4b02208aafc6de600f6f330f40359babeefdd83b0c79d47a1",
+      "size": 327211,
+      "token": "https://github.com/sahlberg/libiscsi/archive/1.20.3.tar.gz#/libiscsi-1.20.3.tar.gz",
+      "wanted": "libiscsi-1.20.3.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libiscsi",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.20.3-1",
+    "name": "libiscsi",
+    "release": "1",
+    "version": "1.20.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libiscsi.spec",
+    "gost12": "539e2de9674ef1b6368e91b70a10756ad85e6b42be222fe177ee3e1fc459fe21",
+    "preprocessed_sha256": "b9bd3b7a3df7d793a6009c6eff92853c39a5ea5a650fa64d49096242d6036fae",
+    "sha256": "f11bbdb3080ea0ffb9029e39b4495054b6f902f79619b42d43b2acf99c898ec9"
+  }
+}
